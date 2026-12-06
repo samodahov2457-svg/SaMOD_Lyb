@@ -1,0 +1,9 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "SaMod"
+version = "1.1.0"
+description = "Библиотека для шифрования и дешифрования текста"
+requires-python = ">=3.10"
